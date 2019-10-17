@@ -4,8 +4,8 @@
 - When to Use What
 - Source Structure
   - Components
-    - Component Docs (Vue)
-    - Style Inventory (Twig/HTML)
+    - Docs (Vue)
+    - Docs (Twig/HTML)
   - CSS
     - Colors
     - Fonts
