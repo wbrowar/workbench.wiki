@@ -1,26 +1,26 @@
-- Installation
-- NPM Scripts
-- Local Config
-- When to Use What
+- [Installation](https://github.com/wbrowar/WB-Starter/wiki/Installation)
+- [NPM Scripts](https://github.com/wbrowar/WB-Starter/wiki/NPM-Scripts)
+- [Local Config](https://github.com/wbrowar/WB-Starter/wiki/Local-Config)
+- [When to Use What](https://github.com/wbrowar/WB-Starter/wiki/When-to-Use-What)
 - Source Structure
-  - Components
-    - Docs (Vue)
-    - Docs (Twig/HTML)
-  - CSS
-    - Colors
-    - Fonts
-    - SVG Icons
-  - Javascript
-    - Loading Vue Components
-    - lazy.js
-    - scrollto.js
-  - Image Processing
-  - Favicons
-  - Templates
+  - [Components](https://github.com/wbrowar/WB-Starter/wiki/Components)
+    - [Docs (Vue)](https://github.com/wbrowar/WB-Starter/wiki/Doc-(Vue))
+    - [Docs (Twig/HTML)](https://github.com/wbrowar/WB-Starter/wiki/Docs-(Twig-HTML))
+  - [CSS](https://github.com/wbrowar/WB-Starter/wiki/CSS)
+    - [Colors](https://github.com/wbrowar/WB-Starter/wiki/Colors)
+    - [Fonts](https://github.com/wbrowar/WB-Starter/wiki/Fonts)
+    - [SVG Icons](https://github.com/wbrowar/WB-Starter/wiki/SVG-Icons)
+  - [Javascript](https://github.com/wbrowar/WB-Starter/wiki/Javascript)
+    - [Loading Vue Components](https://github.com/wbrowar/WB-Starter/wiki/Loading-Vue-Components)
+    - [lazy.js](https://github.com/wbrowar/WB-Starter/wiki/lazy.js)
+    - [scrollto.js](https://github.com/wbrowar/WB-Starter/wiki/scrollto.js)
+  - [Image Processing](https://github.com/wbrowar/WB-Starter/wiki/Image-Processing)
+  - [Favicons](https://github.com/wbrowar/WB-Starter/wiki/Favicons)
+  - [Templates](https://github.com/wbrowar/WB-Starter/wiki/Templates)
 - Project Types
   - Craft CMS
-  - Craft Plugin
-  - Gridsome
+  - [Craft Plugin](https://github.com/wbrowar/WB-Starter/wiki/Craft-Plugin)
+  - [Gridsome](https://github.com/wbrowar/WB-Starter/wiki/Gridsome)
   - HTML
-  - Vue SPA
-- Fixing CORS issues
+  - [Vue SPA](https://github.com/wbrowar/WB-Starter/wiki/Vue-SPA)
+- [Fixing CORS issues](https://github.com/wbrowar/WB-Starter/wiki/Fixin-CORS-Issues)
