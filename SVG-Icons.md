@@ -1,0 +1,7 @@
+- All SVG files in the `_source/_icon` directory will be moved to the `icon` directory in your theme folder.
+- To use an SVG as a background image in CSS, add the filename of the icon to `package.json`, in the `cssIcons` array.
+- These icons can be used in two ways:
+  - To add an SVG background image to an element, add `icon_` + the CSV name to the class attribute. For example, to add a `location` SVG to a `div`, use `<div class="icon_location"></div>`
+  - To modify an SVG you can add CSS Custom Properties to `fill` and other attributes within the SVG, then use a custom mixin for each SVG.
+    - Call `@include icon_location((MAP_KEY: MAP_VALUE))` and replace `MAP_KEY` and `MAP_VALUE` as desired.
+    - In your SVG, use `map-get($map, MAP_KEY)` and change `MAP_KEY` to the key passed into the mixin.
