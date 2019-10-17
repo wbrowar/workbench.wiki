@@ -1,0 +1,8 @@
+- During installation you will be asked to select which components you would like to use in your project. The components will appear in this directory.
+- Components can include the following file:
+  - *`.ejs`* - Used to include the component via [EJS](http://ejs.co)
+  - *`.scss`* - Styles for the component
+  - *`.twig`* - A twig version that can be included via Twig `{{ component.c('COMPONENT_HANDLE', config) }}`
+  - *`.vue`* - A [Vue](https://vuejs.org) single file component file
+  - *`demo.ejs`* - An EJS file used to demonstrate the component‘s styling and functionality in the project‘s Style Inventory
+- All `.scss` and `.vue` files in `_source/_components/` will be processed with EJS during the build process.
