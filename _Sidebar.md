@@ -11,6 +11,7 @@
     - Fonts
     - SVG Icons
   - Javascript
+    - Loading Vue Components
     - lazy.js
     - scrollto.js
   - Image Processing
