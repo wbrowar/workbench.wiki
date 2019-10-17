@@ -9,7 +9,7 @@
   - CSS
     - Colors
     - Fonts
-    - Icons
+    - SVG Icons
   - Javascript
     - lazy.js
     - scrollto.js
