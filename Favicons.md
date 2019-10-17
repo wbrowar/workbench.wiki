@@ -1,0 +1,2 @@
+- Adding a 512x512 `.png` into the `_source/_favicons` folder, and running `npm run prod`, will result in a set of meta images placed in your theme‘s `favicon` folder. HTML for these images will be generated when `_source/_templates/_ejs/_head_meta.ejs` is compiled.
+- Settings in `package.json`, in the `favicon` object, can be changed to set the background color and the theme color used for various favicons files.
